@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--
+    هذا الجزء يحتوي على معلومات الصفحة.
+    لا يظهر مباشرة داخل الموقع.
+    -->
+
+    <meta charset="UTF-8">
+
+    <!--
+    هذا الكود يجعل الموقع مناسبًا للموبايل
+    والشاشات الصغيرة.
+    -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- اسم الموقع الذي يظهر في تبويب المتصفح -->
+    <title>Zayd Abu Saleh | Portfolio</title>
+
+    <!-- ربط ملف CSS مع ملف HTML -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================================
+         HEADER
+         هذا الجزء هو أعلى الموقع.
+
+         يحتوي على:
+         1. اسم ZAYD
+         2. قائمة التنقل
+         3. روابط أقسام الموقع
+    ================================================== -->
+
+    <header>
+
+        <nav class="container">
+
+            <!-- اسم الموقع -->
+            <h2>ZAYD</h2>
+
+
+            <!--
+            هذا الزر يظهر على الهاتف.
+            عند الضغط عليه تفتح قائمة التنقل.
+            JavaScript هو المسؤول عن تشغيله.
+            -->
+
+            <button id="menuButton">☰</button>
+
+
+            <!-- قائمة التنقل -->
+
+            <div id="menu">
+
+                <!-- كل رابط ينقلنا إلى قسم معين -->
+
+                <a href="#home">Home</a>
+
+                <a href="#about">About</a>
+
+                <a href="#skills">Skills</a>
+
+                <a href="#projects">Projects</a>
+
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =================================================
+         MAIN
+         يحتوي على المحتوى الأساسي للموقع.
+    ================================================== -->
+
+    <main>
+
+
+
+        <!-- =================================================
+             HOME SECTION
+             هذه أول واجهة تظهر للمستخدم.
+        ================================================== -->
+
+        <section id="home" class="hero">
+
+            <div class="container hero-content">
+
+
+                <div>
+
+                    <!-- وصف قصير عني -->
+
+                    <p class="small-title">
+                        STUDENT • FOOTBALL PLAYER • PROGRAMMER
+                    </p>
+
+
+                    <!-- العنوان الرئيسي -->
+
+                    <h1>
+                        Hi, I'm <span>Zayd</span>
+                    </h1>
+
+
+                    <!-- نبذة قصيرة -->
+
+                    <p class="intro">
+                        A fast football player, quick learner,
+                        programmer, and air-conditioning &
+                        refrigeration technician.
+                    </p>
+
+
+                    <!-- زر ينقل إلى قسم About -->
+
+                    <a class="button" href="#about">
+                        Discover More
+                    </a>
+
+                </div>
+
+
+
+                <!--
+                هذا الصندوق يعرض بعض المعلومات السريعة عني.
+                -->
+
+                <div class="hero-box">
+
+                    <strong>16</strong>
+
+                    <p>Years Old</p>
+
+                    <p>11th Grade</p>
+
+                    <p>Industrial Secondary School</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             ABOUT
+             هذا القسم يحتوي على معلومات شخصية ودراسية.
+        ================================================== -->
+
+        <section id="about" class="section">
+
+            <div class="container">
+
+                <p class="small-title">
+                    ABOUT ME
+                </p>
+
+                <h2>
+                    Who I Am
+                </h2>
+
+
+
+                <div class="about">
+
+
+                    <!-- البطاقة الأولى -->
+
+                    <div class="card">
+
+                        <p>
+                            My name is Zayd Abu Saleh.
+                            I am 16 years old and I study at
+                            Industrial Secondary School in Nablus.
+                        </p>
+
+
+                        <p>
+                            I have played football since I was little.
+                            I play as a wing and one of my strengths
+                            is speed.
+                        </p>
+
+
+                        <p>
+                            I also enjoy programming and I want to
+                            become a professional Web Developer
+                            in the future.
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- البطاقة الثانية للمعلومات -->
+
+                    <div class="card facts">
+
+                        <p>
+                            <b>Age:</b> 16
+                        </p>
+
+                        <p>
+                            <b>Grade:</b> 11th
+                        </p>
+
+                        <p>
+                            <b>School:</b>
+                            Industrial Secondary School
+                        </p>
+
+                        <p>
+                            <b>City:</b> Nablus
+                        </p>
+
+                        <p>
+                            <b>Subjects:</b>
+                            Physics & Technology
+                        </p>
+
+                        <p>
+                            <b>Goal:</b> Web Developer
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             SKILLS
+             يعرض المهارات والهوايات والخبرات.
+        ================================================== -->
+
+        <section id="skills" class="section dark-section">
+
+            <div class="container">
+
+                <p class="small-title">
+                    WHAT I DO
+                </p>
+
+                <h2>
+                    My Skills
+                </h2>
+
+
+                <!--
+                هذا الـ div يجمع بطاقات المهارات.
+                CSS يستخدم Flexbox لترتيب البطاقات.
+                -->
+
+                <div class="cards">
+
+
+                    <!-- Football -->
+
+                    <article class="card">
+
+                        <div class="icon">
+                            ⚽
+                        </div>
+
+                        <h3>
+                            Football
+                        </h3>
+
+                        <p>
+                            I play as a wing and I am known
+                            for my speed. I have played
+                            since childhood.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Programming -->
+
+                    <article class="card">
+
+                        <div class="icon">
+                            💻
+                        </div>
+
+                        <h3>
+                            Programming
+                        </h3>
+
+                        <p>
+                            I know HTML, CSS and JavaScript,
+                            and I know a little Python.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Technical Work -->
+
+                    <article class="card">
+
+                        <div class="icon">
+                            ❄️
+                        </div>
+
+                        <h3>
+                            Technical Work
+                        </h3>
+
+                        <p>
+                            I work in air conditioning and
+                            refrigeration and can do most
+                            of the work in this field.
+                        </p>
+
+                    </article>
+
+
+
+                    <!-- Fast Learner -->
+
+                    <article class="card">
+
+                        <div class="icon">
+                            🧠
+                        </div>
+
+                        <h3>
+                            Fast Learner
+                        </h3>
+
+                        <p>
+                            I learn new skills quickly
+                            and enjoy improving myself.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             PROJECTS
+             يعرض مشروع البرمجة والإنجاز الرياضي.
+        ================================================== -->
+
+        <section id="projects" class="section">
+
+            <div class="container">
+
+                <p class="small-title">
+                    MY WORK
+                </p>
+
+                <h2>
+                    Project & Achievement
+                </h2>
+
+
+                <div class="project">
+
+
+                    <!-- Snake Game -->
+
+                    <div class="card">
+
+                        <p class="tag">
+                            PROGRAMMING
+                        </p>
+
+                        <h3>
+                            Snake Game
+                        </h3>
+
+                        <p>
+                            A simple Snake Game project
+                            I made while learning programming.
+                        </p>
+
+
+                        <!--
+                        هذا الرابط يفتح لعبة Snake
+                        في صفحة جديدة.
+                        -->
+
+                        <a
+                            class="button"
+                            href="https://sanke-z.netlify.app/"
+                            target="_blank"
+                        >
+                            Play My Game
+                        </a>
+
+                    </div>
+
+
+
+                    <!-- Football Achievement -->
+
+                    <div class="card">
+
+                        <p class="tag">
+                            FOOTBALL
+                        </p>
+
+                        <h3>
+                            Championship Winner
+                        </h3>
+
+                        <p>
+                            One of my proudest football
+                            achievements is winning
+                            a championship.
+                        </p>
+
+                        <div class="trophy">
+                            🏆
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =================================================
+             CONTACT
+             هذا القسم يحتوي على نموذج للتواصل.
+        ================================================== -->
+
+        <section id="contact" class="section dark-section">
+
+            <div class="container">
+
+                <p class="small-title">
+                    GET IN TOUCH
+                </p>
+
+                <h2>
+                    Contact Me
+                </h2>
+
+
+                <!--
+                Form = نموذج.
+                المستخدم يستطيع كتابة اسمه وإيميله ورسالة.
+                JavaScript يتأكد أن الحقول ليست فارغة.
+                -->
+
+                <form id="contactForm" class="card">
+
+
+                    <label for="name">
+                        Name
+                    </label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        placeholder="Your name"
+                    >
+
+
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        placeholder="Your email"
+                    >
+
+
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        placeholder="Your message"
+                    ></textarea>
+
+
+
+                    <button
+                        class="button"
+                        type="submit"
+                    >
+                        Send Message
+                    </button>
+
+
+
+                    <!--
+                    هنا JavaScript سيعرض رسالة
+                    إذا كانت البيانات ناقصة أو صحيحة.
+                    -->
+
+                    <p id="result"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =================================================
+         FOOTER
+         الجزء الموجود في نهاية الموقع.
+    ================================================== -->
+
+    <footer>
+
+        <p>
+            © <span id="year"></span>
+            Zayd Abu Saleh
+        </p>
+
+    </footer>
+
+
+
+    <!-- ربط JavaScript مع HTML -->
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,711 @@
+/* =====================================================
+   GENERAL
+   هذا الجزء مسؤول عن الإعدادات الأساسية للموقع.
+===================================================== */
+
+
+/*
+هذا الكود يطبق الإعدادات على جميع العناصر.
+*/
+
+* {
+    box-sizing: border-box;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+
+/*
+يجعل الانتقال بين أقسام الموقع ناعمًا.
+مثلاً عند الضغط على About.
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/*
+إعداد شكل الصفحة بالكامل.
+*/
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #111827;
+
+    color: #f5efe3;
+
+    line-height: 1.6;
+}
+
+
+
+/* =====================================================
+   CONTAINER
+   هذا الكلاس يجعل المحتوى في المنتصف
+   ويمنع أن يصبح عريضًا جدًا.
+===================================================== */
+
+.container {
+
+    width: 90%;
+
+    max-width: 1050px;
+
+    margin: auto;
+}
+
+
+
+/* =====================================================
+   HEADER
+   هذا الجزء مسؤول عن شكل شريط التنقل العلوي.
+===================================================== */
+
+header {
+
+    background: #0b1220;
+
+    /*
+    يجعل الـ Header يبقى ظاهرًا أثناء النزول بالموقع.
+    */
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 10;
+}
+
+
+
+nav {
+
+    min-height: 70px;
+
+    /*
+    Flexbox يرتب العناصر بجانب بعضها.
+    */
+
+    display: flex;
+
+    /*
+    يضع مسافة بين اسم الموقع والقائمة.
+    */
+
+    justify-content: space-between;
+
+    /*
+    يجعل العناصر في المنتصف عموديًا.
+    */
+
+    align-items: center;
+}
+
+
+
+/*
+شكل اسم ZAYD.
+*/
+
+nav h2 {
+
+    color: #d8c3a5;
+
+    letter-spacing: 3px;
+}
+
+
+
+/*
+شكل روابط القائمة.
+*/
+
+nav a {
+
+    color: #f5efe3;
+
+    text-decoration: none;
+
+    margin-left: 22px;
+}
+
+
+
+/*
+عندما يمر الماوس فوق الرابط
+يتغير لون الرابط.
+*/
+
+nav a:hover {
+
+    color: #d8c3a5;
+}
+
+
+
+/*
+زر القائمة للموبايل.
+يظهر فقط على الشاشات الصغيرة.
+*/
+
+#menuButton {
+
+    display: none;
+
+    background: none;
+
+    border: 1px solid #d8c3a5;
+
+    color: #d8c3a5;
+
+    padding: 7px 10px;
+
+    border-radius: 6px;
+}
+
+
+
+/* =====================================================
+   HOME
+   هذا الجزء مسؤول عن أول واجهة في الموقع.
+===================================================== */
+
+.hero {
+
+    padding: 110px 0;
+
+    background: #172235;
+}
+
+
+
+.hero-content {
+
+    /*
+    نستخدم Flexbox لترتيب النص والصندوق
+    بجانب بعضهما.
+    */
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 50px;
+}
+
+
+
+/*
+العنوان الصغير فوق الاسم.
+*/
+
+.small-title {
+
+    color: #d8c3a5;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+
+
+/*
+العنوان الرئيسي.
+*/
+
+h1 {
+
+    font-size: 65px;
+
+    line-height: 1;
+
+    margin-bottom: 20px;
+}
+
+
+
+/*
+نغير لون اسم Zayd.
+*/
+
+h1 span {
+
+    color: #d8c3a5;
+}
+
+
+
+/*
+عناوين الأقسام.
+*/
+
+h2 {
+
+    font-size: 38px;
+
+    margin-bottom: 25px;
+}
+
+
+
+/*
+النص الموجود في Home.
+*/
+
+.intro {
+
+    color: #c5ceda;
+
+    max-width: 600px;
+
+    font-size: 18px;
+
+    margin-bottom: 28px;
+}
+
+
+
+/* =====================================================
+   BUTTON
+   هذا الجزء مسؤول عن شكل الأزرار.
+===================================================== */
+
+.button {
+
+    display: inline-block;
+
+    background: #d8c3a5;
+
+    color: #111827;
+
+    border: none;
+
+    padding: 11px 18px;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+
+
+/*
+عندما يمر الماوس فوق الزر
+نقلل الشفافية قليلًا.
+*/
+
+.button:hover {
+
+    opacity: 0.85;
+}
+
+
+
+/* =====================================================
+   AGE BOX
+   صندوق العمر والمعلومات.
+===================================================== */
+
+.hero-box {
+
+    background: #d8c3a5;
+
+    color: #111827;
+
+    padding: 30px;
+
+    border-radius: 15px;
+
+    text-align: center;
+
+    min-width: 220px;
+}
+
+
+
+.hero-box strong {
+
+    font-size: 70px;
+
+    display: block;
+
+    line-height: 1;
+}
+
+
+
+/* =====================================================
+   SECTIONS
+   الإعدادات العامة لأقسام الموقع.
+===================================================== */
+
+.section {
+
+    padding: 80px 0;
+}
+
+
+
+.dark-section {
+
+    background: #0d1626;
+}
+
+
+
+/* =====================================================
+   CARDS
+   هذا الجزء مسؤول عن البطاقات.
+===================================================== */
+
+.about,
+.cards,
+.project {
+
+    /*
+    Flexbox لترتيب البطاقات.
+    */
+
+    display: flex;
+
+    gap: 20px;
+
+    /*
+    إذا لم توجد مساحة كافية
+    تنزل البطاقات للسطر التالي.
+    */
+
+    flex-wrap: wrap;
+}
+
+
+
+.about .card {
+
+    flex: 1;
+}
+
+
+
+/*
+الشكل الأساسي لكل بطاقة.
+*/
+
+.card {
+
+    background: #1a2639;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    border: 1px solid #29364d;
+}
+
+
+
+.card p {
+
+    color: #c5ceda;
+
+    margin-bottom: 12px;
+}
+
+
+
+/*
+خط بسيط أسفل معلومات About.
+*/
+
+.facts p {
+
+    border-bottom: 1px solid #29364d;
+
+    padding-bottom: 8px;
+}
+
+
+
+/*
+حجم بطاقات المهارات.
+*/
+
+.cards .card {
+
+    flex: 1 1 220px;
+}
+
+
+
+/*
+حجم الإيموجي الموجود داخل البطاقات.
+*/
+
+.icon {
+
+    font-size: 35px;
+
+    margin-bottom: 10px;
+}
+
+
+
+.card h3 {
+
+    margin-bottom: 10px;
+}
+
+
+
+/* =====================================================
+   PROJECTS
+===================================================== */
+
+.project .card {
+
+    flex: 1;
+}
+
+
+
+/*
+كلمة PROGRAMMING و FOOTBALL.
+*/
+
+.tag {
+
+    color: #d8c3a5 !important;
+
+    font-size: 12px;
+
+    font-weight: bold;
+}
+
+
+
+/*
+حجم كأس البطولة.
+*/
+
+.trophy {
+
+    font-size: 55px;
+
+    margin-top: 10px;
+}
+
+
+
+/* =====================================================
+   CONTACT FORM
+   تنسيق نموذج التواصل.
+===================================================== */
+
+form {
+
+    max-width: 600px;
+
+    margin: auto;
+}
+
+
+
+label {
+
+    display: block;
+
+    margin-top: 12px;
+
+    margin-bottom: 5px;
+}
+
+
+
+input,
+textarea {
+
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #34425a;
+
+    border-radius: 6px;
+
+    background: #111827;
+
+    color: white;
+}
+
+
+
+textarea {
+
+    height: 120px;
+
+    resize: vertical;
+}
+
+
+
+form .button {
+
+    margin-top: 15px;
+}
+
+
+
+/*
+المكان الذي تظهر فيه رسالة JavaScript.
+*/
+
+#result {
+
+    margin-top: 12px;
+}
+
+
+
+/* =====================================================
+   FOOTER
+   نهاية الموقع.
+===================================================== */
+
+footer {
+
+    text-align: center;
+
+    padding: 25px;
+
+    background: #0b1220;
+
+    color: #c5ceda;
+}
+
+
+
+/* =====================================================
+   MOBILE
+   هذا الجزء يجعل الموقع مناسبًا للموبايل.
+===================================================== */
+
+
+/*
+@media تعني:
+إذا كان عرض الشاشة أقل من 700px
+طبّق هذه القواعد.
+*/
+
+@media (max-width: 700px) {
+
+
+    /*
+    إظهار زر القائمة في الموبايل.
+    */
+
+    #menuButton {
+
+        display: block;
+    }
+
+
+
+    /*
+    إخفاء القائمة في البداية.
+    JavaScript يضيف class اسمها open لفتحها.
+    */
+
+    #menu {
+
+        display: none;
+
+        position: absolute;
+
+        top: 70px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: #0b1220;
+
+        padding: 15px;
+    }
+
+
+
+    /*
+    عندما يكون عندنا class اسمها open
+    تظهر القائمة.
+    */
+
+    #menu.open {
+
+        display: block;
+    }
+
+
+
+    /*
+    روابط القائمة تصبح تحت بعضها.
+    */
+
+    #menu a {
+
+        display: block;
+
+        margin: 10px;
+    }
+
+
+
+    /*
+    Home يصبح عموديًا بدل أن يكون بجانب بعضه.
+    */
+
+    .hero-content {
+
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+
+
+    /*
+    نص الاسم يصبح أصغر على الهاتف.
+    */
+
+    h1 {
+
+        font-size: 45px;
+    }
+
+
+
+    /*
+    صندوق العمر يأخذ العرض المتاح.
+    */
+
+    .hero-box {
+
+        min-width: 0;
+    }
+
+}
